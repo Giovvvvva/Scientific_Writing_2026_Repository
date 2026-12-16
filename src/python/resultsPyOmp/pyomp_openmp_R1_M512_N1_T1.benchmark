@@ -1,0 +1,6 @@
+Repetition=1
+Dimension=512
+BlockDimension=1
+Threads=1
+Initialization=0.0022661685943603516
+E2E=0.35256218910217285
